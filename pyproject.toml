@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lane-ijoc"
+version = "1.0.0"
+description = "Logic alignment of non-tuned language models and recommendation systems"
+readme = "README.md"
+requires-python = ">=3.9,<3.12"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Hongke Zhao", email = "hongke@tju.edu.cn" },
+  { name = "Songming Zheng", email = "zhengsongming@tju.edu.cn" },
+  { name = "Likang Wu", email = "wulk@tju.edu.cn" },
+  { name = "Bowen Yu", email = "yubowen04@baidu.com" },
+  { name = "Jing Wang", email = "wangjing060@sf-express.com" },
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
